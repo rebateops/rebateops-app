@@ -1,0 +1,35 @@
+services:
+  - type: web
+    name: rebateops-app
+    runtime: docker
+    plan: starter
+    dockerfilePath: ./Dockerfile
+    autoDeploy: false
+    healthCheckPath: /api/health
+    disk:
+      name: rebateops-runtime
+      mountPath: /var/data/rebateops-runtime
+      sizeGB: 10
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: APP_URL
+        sync: false
+      - key: NEXT_PUBLIC_APP_URL
+        sync: false
+      - key: REBATEOPS_RUNTIME_ROOT
+        value: /var/data/rebateops-runtime
+      - key: REBATEOPS_AUTOMATION_RUNNER_MODE
+        value: cloud
+      - key: REBATEOPS_AUTOMATION_TOKEN
+        generateValue: true
+      - key: GOOGLE_CLIENT_ID
+        sync: false
+      - key: GOOGLE_CLIENT_SECRET
+        sync: false
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: REBATEOPS_OPERATOR_USER
+        sync: false
+      - key: REBATEOPS_OPERATOR_PASSWORD
+        sync: false

@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://rebateops.local/schemas/review_queue_entry.json",
+  "title": "ReviewQueueEntry",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "job_id",
+    "priority",
+    "queue_state",
+    "assigned_owner",
+    "recommended_action",
+    "reason",
+    "next_due_at"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "job_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "priority": {
+      "type": "string",
+      "enum": ["low", "medium", "high", "urgent"]
+    },
+    "queue_state": {
+      "type": "string",
+      "enum": ["queued", "waiting_on_customer", "waiting_on_office", "in_review", "resolved"]
+    },
+    "assigned_owner": {
+      "type": "string",
+      "minLength": 1
+    },
+    "recommended_action": {
+      "type": "string",
+      "minLength": 1
+    },
+    "reason": {
+      "type": "string",
+      "minLength": 1
+    },
+    "next_due_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  }
+}

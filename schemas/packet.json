@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://rebateops.local/schemas/packet.json",
+  "title": "RebateOpsPacketDraft",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "accountHolder",
+    "installAddress",
+    "utilityTerritory",
+    "installDate",
+    "contractorName",
+    "contractorPhone",
+    "equipmentType",
+    "manufacturer",
+    "modelNumber",
+    "serialNumber",
+    "installedCost",
+    "itemizedInvoice",
+    "installNotes",
+    "utilityBill",
+    "proofOfPayment",
+    "customerSignature",
+    "accountMatchConfirmed",
+    "tenantOccupied",
+    "landlordAuthorization",
+    "correctionNotice"
+  ],
+  "properties": {
+    "accountHolder": {
+      "type": "string"
+    },
+    "installAddress": {
+      "type": "string"
+    },
+    "utilityTerritory": {
+      "type": "string"
+    },
+    "installDate": {
+      "type": "string",
+      "format": "date"
+    },
+    "contractorName": {
+      "type": "string"
+    },
+    "contractorPhone": {
+      "type": "string"
+    },
+    "equipmentType": {
+      "type": "string"
+    },
+    "manufacturer": {
+      "type": "string"
+    },
+    "modelNumber": {
+      "type": "string"
+    },
+    "serialNumber": {
+      "type": "string"
+    },
+    "installedCost": {
+      "type": "string",
+      "pattern": "^\\d+(\\.\\d{1,2})?$"
+    },
+    "itemizedInvoice": {
+      "type": "boolean"
+    },
+    "installNotes": {
+      "type": "boolean"
+    },
+    "utilityBill": {
+      "type": "boolean"
+    },
+    "proofOfPayment": {
+      "type": "boolean"
+    },
+    "customerSignature": {
+      "type": "boolean"
+    },
+    "accountMatchConfirmed": {
+      "type": "boolean"
+    },
+    "tenantOccupied": {
+      "type": "boolean"
+    },
+    "landlordAuthorization": {
+      "type": "boolean"
+    },
+    "correctionNotice": {
+      "type": "boolean"
+    }
+  }
+}

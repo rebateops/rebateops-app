@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://rebateops.local/schemas/job.json",
+  "title": "RebateOpsJob",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "contractor",
+    "customer",
+    "city",
+    "dueWindow",
+    "packetTarget",
+    "equipment",
+    "draft",
+    "packetState",
+    "createdAt",
+    "updatedAt"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "targetId": {
+      "type": "string"
+    },
+    "targetName": {
+      "type": "string"
+    },
+    "contractor": {
+      "type": "string",
+      "minLength": 1
+    },
+    "customer": {
+      "type": "string",
+      "minLength": 1
+    },
+    "city": {
+      "type": "string",
+      "minLength": 1
+    },
+    "dueWindow": {
+      "type": "string",
+      "minLength": 1
+    },
+    "packetTarget": {
+      "type": "string",
+      "minLength": 1
+    },
+    "equipment": {
+      "type": "string",
+      "minLength": 1
+    },
+    "draft": {
+      "$ref": "https://rebateops.local/schemas/packet.json"
+    },
+    "packetState": {
+      "type": "string",
+      "enum": [
+        "intake",
+        "assembling",
+        "ready_for_review",
+        "locked",
+        "exported"
+      ]
+    },
+    "assets": {
+      "type": "array",
+      "items": {
+        "$ref": "https://rebateops.local/schemas/document.json"
+      }
+    },
+    "createdAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "updatedAt": {
+      "type": "string",
+      "format": "date-time"
+    }
+  }
+}

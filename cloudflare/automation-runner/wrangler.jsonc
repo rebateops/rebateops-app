@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "rebateops-automation-runner",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-01-15",
+  "triggers": {
+    "crons": ["* * * * *"]
+  },
+  "observability": {
+    "enabled": true
+  },
+  "vars": {
+    "APP_BASE_URL": "https://app.rebateops.com"
+  }
+}

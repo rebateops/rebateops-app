@@ -12,6 +12,7 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    "branding/launch-deck/pptxgenjs_helpers/**",
   ]),
 ]);
 

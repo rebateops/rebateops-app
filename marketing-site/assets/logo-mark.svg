@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="RebateOps mark">
+  <defs>
+    <linearGradient id="markBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#11222c" />
+      <stop offset="100%" stop-color="#214555" />
+    </linearGradient>
+    <linearGradient id="markAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e36a2f" />
+      <stop offset="100%" stop-color="#b98e4b" />
+    </linearGradient>
+  </defs>
+  <rect width="96" height="96" rx="28" fill="url(#markBg)" />
+  <rect x="14" y="14" width="68" height="68" rx="20" fill="none" stroke="rgba(255,255,255,0.16)" />
+  <rect x="18" y="18" width="16" height="16" rx="3" transform="rotate(45 26 26)" fill="url(#markAccent)" />
+  <text
+    x="50%"
+    y="54%"
+    text-anchor="middle"
+    dominant-baseline="middle"
+    font-family="'IBM Plex Mono', monospace"
+    font-size="28"
+    letter-spacing="6"
+    fill="#ffffff"
+  >
+    RO
+  </text>
+</svg>

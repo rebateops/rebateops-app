@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 120" role="img" aria-label="RebateOps">
+  <defs>
+    <linearGradient id="lockBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#11222c" />
+      <stop offset="100%" stop-color="#214555" />
+    </linearGradient>
+    <linearGradient id="lockAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e36a2f" />
+      <stop offset="100%" stop-color="#b98e4b" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="12" width="96" height="96" rx="28" fill="url(#lockBg)" />
+  <rect x="14" y="26" width="68" height="68" rx="20" fill="none" stroke="rgba(255,255,255,0.16)" />
+  <rect x="18" y="30" width="16" height="16" rx="3" transform="rotate(45 26 38)" fill="url(#lockAccent)" />
+  <text x="48" y="69" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="28" letter-spacing="6" fill="#ffffff">RO</text>
+  <text x="132" y="54" font-family="'Bitter', Georgia, serif" font-size="46" font-weight="600" fill="#11222c">RebateOps</text>
+  <text x="132" y="84" font-family="'Space Grotesk', sans-serif" font-size="18" fill="#5b6872">Submission-readiness workflow for HVAC rebate paperwork</text>
+</svg>

@@ -1,0 +1,13 @@
+{
+  "id": "check_001",
+  "program": "nicor_residential_baseline",
+  "code": "invoice_complete",
+  "label": "Invoice includes installer, install date, and itemized equipment",
+  "category": "invoice",
+  "description": "Invoice must be itemized enough for reviewer verification.",
+  "required": true,
+  "status": "pending_review",
+  "source_document_types": ["invoice"],
+  "evidence_document_ids": ["doc_invoice_001"],
+  "notes": "Discount line present; verify net installed cost handling."
+}

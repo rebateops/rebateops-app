@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72" role="img" aria-label="Proof icon">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#11222c" />
+      <stop offset="100%" stop-color="#214555" />
+    </linearGradient>
+  </defs>
+  <rect width="72" height="72" rx="22" fill="url(#bg)" />
+  <circle cx="36" cy="36" r="18" fill="none" stroke="rgba(255,255,255,0.16)" />
+  <path d="m28 36 6 6 11-14" fill="none" stroke="#1f7064" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="50" cy="22" r="5" fill="#e36a2f" />
+</svg>

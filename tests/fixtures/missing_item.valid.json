@@ -1,0 +1,12 @@
+{
+  "id": "missing_001",
+  "job_id": "job_nicor_001",
+  "code": "proof_of_payment",
+  "label": "Proof of payment needed",
+  "description": "Need a paid invoice, financing agreement, or other accepted payment evidence.",
+  "severity": "high",
+  "owner_role": "office_admin",
+  "status": "requested",
+  "source_document_types": ["invoice", "proof_of_payment"],
+  "resolution_notes": null
+}

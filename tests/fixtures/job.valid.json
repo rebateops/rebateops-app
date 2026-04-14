@@ -1,0 +1,58 @@
+{
+  "id": "job-nicor-001",
+  "targetId": "target-001",
+  "targetName": "Northwind Chicago",
+  "contractor": "Northwind Chicago",
+  "customer": "Avery Johnson",
+  "city": "Naperville",
+  "dueWindow": "Submit by May 31, 2026",
+  "packetTarget": "Nicor Residential Baseline",
+  "equipment": "Bosch cold-climate heat pump",
+  "draft": {
+    "accountHolder": "Avery Johnson",
+    "installAddress": "1484 Maple Ave, Naperville, IL",
+    "utilityTerritory": "Nicor",
+    "installDate": "2026-03-18",
+    "contractorName": "Northwind Chicago",
+    "contractorPhone": "847-555-0144",
+    "equipmentType": "Heat pump installation",
+    "manufacturer": "Bosch",
+    "modelNumber": "BOVA20HDN1M20G",
+    "serialNumber": "SN-88402",
+    "installedCost": "12450.75",
+    "itemizedInvoice": true,
+    "installNotes": true,
+    "utilityBill": true,
+    "proofOfPayment": false,
+    "customerSignature": true,
+    "accountMatchConfirmed": true,
+    "tenantOccupied": false,
+    "landlordAuthorization": false,
+    "correctionNotice": false
+  },
+  "packetState": "ready_for_review",
+  "assets": [
+    {
+      "id": "asset-001",
+      "jobId": "job-nicor-001",
+      "filename": "johnson-heat-pump-invoice.pdf",
+      "mimeType": "application/pdf",
+      "storedPath": "runtime/rebate-store/uploads/job-nicor-001/asset-001-johnson-heat-pump-invoice.pdf",
+      "classification": "invoice",
+      "extractionStatus": "needs_review",
+      "uploadedAt": "2026-03-24T18:47:00.000Z",
+      "source": "shared_upload",
+      "extractedFields": [
+        {
+          "field": "installedCost",
+          "value": "12450.75",
+          "source": "deterministic"
+        }
+      ],
+      "validationStatus": "pending_real_validation",
+      "proofOrigin": "live_upload"
+    }
+  ],
+  "createdAt": "2026-03-24T18:45:00.000Z",
+  "updatedAt": "2026-03-24T19:12:00.000Z"
+}

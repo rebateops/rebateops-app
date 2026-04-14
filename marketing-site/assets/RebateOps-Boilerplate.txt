@@ -1,0 +1,9 @@
+RebateOps provides paperwork support for HVAC rebate contractors.
+
+The product is built for the point where installs are complete but invoices, utility context, equipment proof, and missing documents still keep packet review slow and error-prone.
+
+RebateOps helps contractors organize paperwork, surface blockers, tighten follow-up, and prepare cleaner packets without claiming guaranteed approval, guaranteed timelines, or autonomous end-to-end filing.
+
+Current focus: northern Illinois HVAC and heat-pump contractors.
+Website: https://rebateops.co
+Contact: hello@rebateops.co

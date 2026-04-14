@@ -1,0 +1,22 @@
+{
+  "accountHolder": "Avery Johnson",
+  "installAddress": "1484 Maple Ave, Evanston, IL",
+  "utilityTerritory": "Nicor",
+  "installDate": "2026-03-18",
+  "contractorName": "Northwind Chicago",
+  "contractorPhone": "847-555-0144",
+  "equipmentType": "Heat pump installation",
+  "manufacturer": "Bosch",
+  "modelNumber": "BOVA20HDN1M20G",
+  "serialNumber": "SN-88402",
+  "installedCost": "12450.75",
+  "itemizedInvoice": true,
+  "installNotes": true,
+  "utilityBill": true,
+  "proofOfPayment": false,
+  "customerSignature": true,
+  "accountMatchConfirmed": true,
+  "tenantOccupied": false,
+  "landlordAuthorization": false,
+  "correctionNotice": false
+}

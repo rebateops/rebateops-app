@@ -1,0 +1,10 @@
+.git
+.next
+node_modules
+runtime
+output
+coverage
+npm-debug.log
+.DS_Store
+tasks
+tests

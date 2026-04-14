@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72" role="img" aria-label="Request icon">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#11222c" />
+      <stop offset="100%" stop-color="#214555" />
+    </linearGradient>
+  </defs>
+  <rect width="72" height="72" rx="22" fill="url(#bg)" />
+  <rect x="15" y="17" width="42" height="38" rx="12" fill="none" stroke="rgba(255,255,255,0.16)" />
+  <path d="M23 30h26" stroke="#1f7064" stroke-width="4" stroke-linecap="round" />
+  <path d="M23 39h18" stroke="#ffffff" stroke-width="4" stroke-linecap="round" />
+  <circle cx="50" cy="48" r="8" fill="#e36a2f" />
+  <path d="M50 44v8M46 48h8" stroke="#ffffff" stroke-width="3" stroke-linecap="round" />
+</svg>
